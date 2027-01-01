@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expense-tracker": {
+      "command": "python",
+      "args": ["C:\\projects\\expense-mcp\\server.py"]
+    }
+  }
+}
